@@ -1,0 +1,15 @@
+langchain-core 
+dotenv
+huggingface_hub
+PyPDF
+langchain_community 
+langchain_huggingface
+langchain_Openai
+chromadb
+langchain_google_genai
+streamlit
+docx2txt
+python-docx 
+sentence-transformers
+flask
+flask-cors
